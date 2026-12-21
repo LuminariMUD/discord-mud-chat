@@ -32,12 +32,12 @@
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
     "emoji-regex": "^11.0.0",
-    "mariadb": "^3.5.5",
+    "mariadb": "^3.5.6",
     "winston": "^3.19.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0"
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
   }
 }
